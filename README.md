@@ -1,1 +1,0 @@
-# CodingCamp-8-June-2026-Nathan-Viriya-Pratama
